@@ -78,6 +78,30 @@
             #endregion
 
 
+            Console.WriteLine("\n Part 02 : Practical Questions");
+
+            Shipment sh1 = new Shipment("TRK123");
+            Shipment sh2 = new Shipment();
+
+            //sh2.TrackingCode = "TRk123";
+            sh2.Description = "TRk123 Desc";
+            sh2.Destination = new DeliveryAddress("cairo", "tahreer streer", 10);
+            sh2.Weight = 67.5m;
+
+            Console.Write("sh1: ");
+            sh1.PrintShipment();
+
+            Console.WriteLine("\nsh2: ");
+            sh2.PrintShipment();
+
+            sh2.UpdateDeliveryFee(47m);
+
+            Console.WriteLine($"sh2-EstimatedCost: {sh2.EstimatedCost}");
+
+
+
+
+
         }
     }
 }
