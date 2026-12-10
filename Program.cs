@@ -99,6 +99,12 @@
             Console.WriteLine($"sh2-EstimatedCost: {sh2.EstimatedCost}");
 
 
+            Shipment sh = new ExpressShipment(
+                "SH802", "Mobile", 2, 60,
+                new DeliveryAddress(), 30
+            );
+
+            Console.WriteLine($"\nsh.EstimatedCost : {sh.EstimatedCost}");
 
 
 

@@ -74,7 +74,7 @@
             }
         }
 
-        public decimal EstimatedCost => this.deliveryFee + (this.weight * 5);
+        public virtual decimal EstimatedCost => this.deliveryFee + (this.weight * 5);
 
 
         public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination)
